@@ -1,12 +1,8 @@
-```yaml
 cff-version: 1.2.0
-message: "Please cite this manual using the metadata below."
+message: "If you use this manual, please cite it using the metadata below."
 title: "Client Acquisition Systems Manual"
 authors:
-  - family-names: "karadenizli29"
+  - family-names: "Karadenizli29"
 version: "1.0.0"
 date-released: 2026-06-10
 url: "https://github.com/karadenizli29/client-acquisition-systems-manual"
-license: "CC-BY-4.0"
-abstract: "A free, text-first technical reference for freelancers and small service businesses that want to build a simple client acquisition system without paid ads."
-```
