@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite this manual using the metadata below."
+
+authors:
+
+* name: "karadenizli29"
+
+title: "Client Acquisition Systems Manual"
+version: "1.0.0"
+date-released: 2026-06-10
+
+abstract: "A free, text-first technical reference for freelancers and small service businesses that want to build a simple client acquisition system without paid ads."
+
+repository: "https://github.com/karadenizli29/client-acquisition-systems-manual"
+url: "https://getclientswithoutads.systeme.io/"
+
+keywords:
+
+* client acquisition
+* lead generation
+* freelancing
+* small business
+* marketing automation
+* technical documentation
+
+preferred-citation:
+type: manual
+authors:
+- name: "karadenizli29"
+title: "Client Acquisition Systems Manual"
+version: "1.0.0"
+year: 2026
+url: "https://github.com/karadenizli29/client-acquisition-systems-manual"
